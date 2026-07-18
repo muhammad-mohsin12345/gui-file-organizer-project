@@ -15,8 +15,6 @@ from tkinter import ttk
 from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill
 
-
-# ------------------------------------------------------------------
 # File categories (same logic as before)
 # ------------------------------------------------------------------
 FILE_CATEGORIES = {
